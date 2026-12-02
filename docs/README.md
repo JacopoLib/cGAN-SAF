@@ -6,7 +6,7 @@ its components. It is used for two properties of sustainable aviation fuels (SAF
 **freezing point** (T<sub>fz</sub>).
 
 > Liberatori J., Iavarone S., Vicquelin R., *Uncertainty-aware sustainable aviation fuel property prediction using a
-> conditional generative adversarial network with attention pooling*, Energy & Fuels (submitted for publication).
+> conditional generative adversarial network with attention pooling*, Fuel (submitted for publication).
 
 ## In one paragraph
 
