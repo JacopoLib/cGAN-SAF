@@ -141,7 +141,7 @@ The `docs/` folder describes the code in detail, starting from [`docs/README.md`
 @article{Liberatori2026cGAN,
   title   = {Uncertainty-aware sustainable aviation fuel property prediction using a conditional generative adversarial network with attention pooling},
   author  = {Liberatori, Jacopo and Iavarone, Salvatore and Vicquelin, Ronan},
-  journal = {Energy \& Fuels (submitted for publication)},
+  journal = {Fuel (submitted for publication)},
   year    = {2026}
 }
 ```
